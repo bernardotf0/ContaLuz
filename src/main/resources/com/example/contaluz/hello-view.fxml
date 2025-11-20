@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.example.contaluz.HelloController"
+      alignment="CENTER" spacing="15"
+      prefWidth="450" prefHeight="300">
+
+    <children>
+
+        <Label text="Simulador de Conta de Luz" style="-fx-font-size: 18px;"/>
+
+        <TextField fx:id="txtNome" promptText="Nome do cliente" prefWidth="250"/>
+
+        <TextField fx:id="txtKwh" promptText="Consumo em kWh" prefWidth="250"/>
+
+        <ComboBox fx:id="comboTipo" prefWidth="250"/>
+
+        <Button text="Calcular" onAction="#calcularConta" />
+
+        <Label fx:id="lblResultado" text="" wrapText="true" prefWidth="380"/>
+
+    </children>
+
+</VBox>
